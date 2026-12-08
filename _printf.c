@@ -20,6 +20,9 @@ static int handle_format(char specifier, va_list *args)
 	if (specifier == '%')
 		return (print_percent());
 
+	if (specifier == 'd' || specifier == 'i')
+		return (print_int(va_arg(*args, int)));
+
 	result = print_percent();
 	if (result < 0)
 		return (-1);

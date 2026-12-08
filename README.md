@@ -23,7 +23,8 @@ int _printf(const char *format, ...);
 | `%%` | a literal `%` |
 
 An unknown specifier such as `%r` is printed as is (`%r`), like the standard `printf`.
-
+- `%d`: Prints a signed decimal integer.
+- `%i`: Prints a signed decimal integer.
 ## Flowchart
 
 ```mermaid
